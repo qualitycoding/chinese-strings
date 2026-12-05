@@ -14,3 +14,24 @@
 | 2026-10-03 | S-008 | Bowed techniques (pizzicato, harmonic, tremolo, glissando) and the "noise suppressor" (S-008 actions 1–2) not implemented in S-008; to be done in S-009 with T-035..T-040. | Their tests and the keyswitch routing are S-009 deliverables; G-003a evidence (open strings, scale, legato, vibrato) does not need them. |
 | 2026-10-03 | S-008 | Yehu/banhu radiation: normalised by mean power over [lowest note, 6 kHz], 60 % wet / 40 % dry body signal, level trim 0.8 (DD). Legato note change: 25 ms output duck. Bowed voice output level 0.6 (DD). | The measured yehu response spans ≈ 47 dB; a peak-based normalisation left ordinary notes ≈ 35 dB down and a mean-power one clipped (+3.9 dBFS). The duck hides a click when a legato change moves to another string design. Values are DD and can be changed at G-003a. |
 | 2026-10-03 | S-008 | Added `CS_BUILD_TOOLS` CMake option (default ON), `tools/pitch_sweep/` (not in the plan's output list) and changed `.gitignore` to `renders/**/*.wav`. G-003a WAVs are published on branch `evidence/G-003a`, not on `impl/v0`. | The 32 WAVs are 86 MB; keeping them out of the implementation history. `pitch_sweep` makes the per-note pitch table in the report reproducible. |
+
+## v3.9 addendum amendment (2026-11-02, branch `impl-v39-addendum-20261102`)
+
+**Repository:** `qualitycoding/chinese-strings` — 2026-11-02.
+
+1. **Source-tip drift (D-901).** Planning source branch tip `86d2418509f55342cde2839bc3f3cfacbf7a1a12` is the
+   rollout phase's addendum publication commit, direct child of audited
+   `35cc365580a77c6e27797bc278c8eeee6e0d58e6`. Implementation branch descends from the tip; nothing newer was
+   overwritten.
+2. **Git transport unavailable (D-905).** `github.com:443` git transport is
+   blocked from this sandbox; all clone-equivalent reads used `codeload` and all
+   commits/pushes used the authenticated GitHub Git database API. Remote SHAs
+   were verified after every push via the refs API. The addendum's
+   push-and-verify cadence was preserved in substance.
+3. **No local build/test/mutation execution (D-905).** Estimates in
+   `reviews/MUTATION.md` and the CI matrix are marked as estimates pending the
+   first CI run; no unrun check is reported as passed.
+4. **No fresh-context reviewer (D-906).** Cold read and adversarial review
+   recorded as same-author substitutions with High risk, per S-ADD-090.
+5. **Learning-store push deferred.** G-003 destinations requested; pushes
+   await sign-off (do-not-push until then).

@@ -39,3 +39,7 @@ premortem/{round-N.md,RISK_REGISTER.md}, .checkpoints/state.json.
 | Flag | Value | Justification |
 |---|---|---|
 | `audio` | true | Blind listening realism protocol at G-003a–d (D-025); listener-evaluated sound is in scope, frozen tests unchanged. |
+
+## v3.9 addendum profile confirmation
+
+Active profiles unchanged; `software` active; `software.deploys` unchanged. Target protocol v3.9.

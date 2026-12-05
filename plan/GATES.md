@@ -46,3 +46,11 @@ original evidence bundles remain in force and are not overwritten.
   the step named in the G-003a–d table.
 - **Status:** G-003a round-001 blocked — references not secured
   (`listening/G-003a/round-001/result.json`).
+
+## G-003 — split learning stores (v3.9)
+
+Lessons and knowledge are pushed to **separate** stores: the `Lessons`
+repository and the `knowledge` repository. G-003 requests the destinations at
+plan close; **do-not-push** either store until human sign-off; the documented
+bundle fallback applies when sign-off is withheld. Store publication never holds
+up the repository amendment's completion record.
