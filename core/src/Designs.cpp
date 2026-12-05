@@ -72,7 +72,7 @@ static double calibrateNote(Voice& v, NoteDesign& nd, int m, double fs, std::vec
 }
 static void calibrateBowed(Designs& ds, const InstrumentSpec& sp, double fs) {
     std::shared_ptr<const Designs> view(std::shared_ptr<void>(), &ds);          // non-owning alias of the table being built
-    auto v = makeBowedVoice(); v->prepare(fs, sp, view); std::vector<float> y; std::vector<char> ok(ds.notes.size(), 0);
+    auto v = makeBowedVoice(); v->setExpressive(false); v->prepare(fs, sp, view); std::vector<float> y; std::vector<char> ok(ds.notes.size(), 0);
     for (int m = sp.midiLow; m <= sp.midiHigh; ++m) {
         NoteDesign& nd = ds.notes[(std::size_t) (m - sp.midiLow)]; if (nd.hz12 > 0.4 * fs) continue;
         const StringSpec& st = sp.strings[(std::size_t) nd.stringIdx];

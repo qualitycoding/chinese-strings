@@ -32,6 +32,7 @@ public:
     virtual void setHz(double hz) = 0;
     virtual void render(float* out, int n, const VoiceParams& p) noexcept = 0;   // adds into out
     virtual void reset() noexcept = 0;
+    virtual void setExpressive(bool) noexcept {}   // bow noise and level drift on/off; the pitch calibration in Designs.cpp measures the voice with them off
     bool active = false, releasing = false;
     int note = -1, channel = 1, stringIdx = 0; double stop = 0, hz = 0; std::uint64_t age = 0;
 };
