@@ -9,7 +9,7 @@ Implement `chinese-strings`: a JUCE 9 plugin (VST3, AU on macOS, Standalone) tha
 `software` only (`software.deploys = false`). Rules 7/8 and G-001 do not apply. See plan/PROFILE.md.
 
 ## Generation branch
-`gen-20261003T134254Z-chinese-strings-vst` (this branch). S-001 creates `impl/v0` from its head.
+The plan was generated on `gen-20261003T134254Z-chinese-strings-vst` and `impl/v0` was created from its head at S-001. That branch has since been deleted: its history, and the v3.9 addendum branch merged on 2026-12-05, are contained in `impl/v0` (this branch), which now holds the plan under `plan/`.
 
 ## Reading order
 1. HANDOFF.md (this file) 2. plan/PROFILE.md 3. plan/ASSUMPTIONS.md 4. plan/DECISIONS.md (decisions + decision rules DR-01..DR-13 + default rule) 5. plan/INSTRUMENT_DATA.md 6. plan/GATES.md 7. plan/PLAN.md 8. plan/ENVIRONMENT.md and plan/deps.lock.json 9. tests/TESTS.md, tests/RED_REPORT.md 10. plan/TRACEABILITY.md 11. research/ (background only; claims cited by ID in decisions).
