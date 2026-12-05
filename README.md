@@ -5,8 +5,8 @@ with digital waveguides. No samples.
 
 > **Status: work in progress. There is no usable plugin yet.** This `main` branch holds only the
 > licence and this file. The engine is being built on the **`impl/v0`** branch, which stopped at step
-> S-008 to wait for a human listening check (gate G-003a). The planning documents are on the
-> `gen-20261003T134254Z-chinese-strings-vst` branch.
+> S-008 to wait for a human listening check (gate G-003a). The planning documents are in `plan/` on
+> `impl/v0`; the original planning branch has been merged and deleted.
 
 ## What exists on `impl/v0`
 
