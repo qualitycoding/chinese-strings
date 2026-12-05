@@ -1,0 +1,1 @@
+iterate: all 8 bowed instruments sound close to references but too clean (no bow-hair noise), too static (no natural variation in bow force/speed/pitch), and tone colour is off; general mechanisms only, no per-clip constants
